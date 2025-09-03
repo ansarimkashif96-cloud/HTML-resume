@@ -1,0 +1,14 @@
+h1{
+    color: rgb(160, 123, 233);
+    font-size: 2em;
+}
+.text{
+    color: rgb(208, 90, 212);
+    background-color: rgb(203, 212, 221);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2em;
+}
+p{
+   color: #8ca112;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
